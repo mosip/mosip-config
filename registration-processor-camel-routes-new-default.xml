@@ -244,8 +244,7 @@
             <to uri="workflow-cmd://anonymous-profile" />
          </when>
          <otherwise>
-            <to uri="workflow-cmd://complete-as-failed" />
-            <to uri="workflow-cmd://anonymous-profile" />
+            <to uri="eventbus://demo-dedupe-bus-in" />
          </otherwise>
       </choice>
    </route>
