@@ -9,6 +9,10 @@ This repository works in conjunction with the **Spring Cloud Config Server**, en
 
 For setup and startup instructions for config server, refer to the  [MOSIP Config Server Setup Guide](https://docs.mosip.io/1.2.0/modules/registration-processor/registration-processor-developers-guide#environment-setup).
 
+## Java 25
+
+The `develop-java25` branch is the Java 25 line for this repository. It is cut from `develop`.
+
 ## Contribution & Community
 
 • To learn how you can contribute code to this application, [click here](https://docs.mosip.io/1.2.0/community/code-contributions).
